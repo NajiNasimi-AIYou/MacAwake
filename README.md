@@ -4,7 +4,7 @@ Keep your Mac’s display on while you read, give a presentation, or watch a lon
 
 ## Get started
 
-1. [Download Keep Display Awake for Mac.zip](./Keep%20Display%20Awake%20for%20Mac.zip?raw=true) and unzip it. The ZIP includes the executable script and a short guide.
+1. [Download MacAwake.zip](https://github.com/NajiNasimi-AIYou/MacAwake/releases/latest/download/MacAwake.zip) and unzip it. The ZIP includes the executable script and a short guide.
 2. Double-click **Keep Display Awake.command**. In Terminal, type **1** and press Return.
 3. When macOS confirms display wake is active, press Return and close Terminal.
 
